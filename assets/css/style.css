@@ -1,0 +1,71 @@
+/* style.css - Custom styles for Blood Bank Management System */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+h2 {
+    margin-top: 20px;
+    color: #dc3545;
+    font-weight: 700;
+    text-align: center;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.table th, .table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #dc3545;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+nav ul li a:hover {
+    background: #f1f1f1;
+    color: #c82333;
+}
+
+.form-control, .form-select {
+    border-radius: 8px;
+}
+
+.container {
+    margin-top: 40px;
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0;
+}
